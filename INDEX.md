@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/crow-voice-core.md` | core voice DNA |
+| `voice/crow-voice-quotes.md` | verified voice quotes |
 
 ## World
 
